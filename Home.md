@@ -1,0 +1,2 @@
+# AltSum Programming Language
+### Inspirations To Make The Language : quote from BrokeWebDeveloper = "I Didn't Know The Thing That I Was Making Until I Realised That With Unique Syntax, You Could Make A ""Whole New Type Of Language"" BrainF*** and Cow Did this, they changed the Syntax of the regular programming language for weird looking syntax that nobody knows how to learn because they aren't familiar with the syntax, and this language that I make was function like this : so the language is translated into Java then again translated to Machine Code."
